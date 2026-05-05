@@ -1,0 +1,199 @@
+.filters {
+  background-color: var(--color-dark-light);
+  color: white;
+  padding: var(--spacing-md);
+  width: 240px;
+  flex-shrink: 0;
+}
+
+.filters__section {
+  line-height: 25px;
+  margin-bottom: var(--spacing-md);
+}
+
+.filters__section--border {
+  padding-top: var(--spacing-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.filters__toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-xs) 0;
+  cursor: pointer;
+}
+
+.filters__toggle-label {
+  display: flex;
+  align-items: center;
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.filters__toggle-label > img {
+    padding-right: 10px;
+    width: 22px;
+}
+
+.filters__switch {
+  width: 40px;
+  height: 20px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 10px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.filters__switch--on {
+  background-color: var(--color-primary);
+}
+
+.filters__switch-knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  background-color: white;
+  border-radius: 50%;
+  transition: transform var(--transition-fast);
+}
+
+.filters__switch--on .filters__switch-knob {
+  transform: translateX(20px);
+}
+
+/* Цена */
+.filters__price-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+.filters__price-label {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.filters__price-range-text {
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.filters__price-slider {
+  position: relative;
+  height: 24px;
+  margin: var(--spacing-sm) 0;
+}
+
+.filters__price-slider-track {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  transform: translateY(-50%);
+}
+
+.filters__price-slider-fill {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  background-color: var(--color-primary);
+  border-radius: 2px;
+  transform: translateY(-50%);
+}
+
+.filters__price-slider-input {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.filters__price-slider-input::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.filters__price-slider-input::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: white;
+  cursor: pointer;
+  pointer-events: auto;
+  border: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.filters__price-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.5);
+  margin-top: var(--spacing-xs);
+}
+
+/* Кнопка сброса */
+.filters__reset {
+  width: 100%;
+  padding: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-sm);
+  color: rgba(255, 255, 255, 0.7);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.filters__reset:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ReadOnly state */
+.filters--readonly {
+  opacity: 0.8;
+}
+
+.filters--readonly .filters__toggle {
+  cursor: default;
+}
+
+.filters--readonly .filters__toggle--disabled {
+  opacity: 0.6;
+}
+
+.filters--readonly .filters__switch {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.filters--readonly .filters__price-slider-input:disabled::-webkit-slider-thumb {
+  cursor: default;
+}
+
+.filters--readonly .filters__price-slider-input:disabled::-moz-range-thumb {
+  cursor: default;
+}

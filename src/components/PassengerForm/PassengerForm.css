@@ -1,0 +1,191 @@
+.passenger-form {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  margin-bottom: var(--spacing-md);
+}
+
+.passenger-form__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.passenger-form__collapse,
+.passenger-form__close {
+  cursor: pointer;
+  color: var(--color-text-light);
+  font-size: var(--font-size-lg);
+  width: 24px;
+  text-align: center;
+}
+
+.passenger-form__collapse:hover,
+.passenger-form__close:hover {
+  color: var(--color-text);
+}
+
+.passenger-form__title {
+  flex: 1;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.passenger-form__body {
+  padding: var(--spacing-md);
+}
+
+.passenger-form__type {
+  margin-bottom: var(--spacing-md);
+}
+
+.passenger-form__select {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-base);
+  background-color: white;
+  min-width: 180px;
+}
+
+.passenger-form__select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.passenger-form__row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.passenger-form__group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.passenger-form__label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+}
+
+.passenger-form__input {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+}
+
+.passenger-form__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.passenger-form__input--error {
+  border-color: var(--color-error);
+}
+
+.passenger-form__error {
+  font-size: var(--font-size-xs);
+  color: var(--color-error);
+}
+
+.passenger-form__gender {
+  display: flex;
+  gap: 0;
+}
+
+.passenger-form__gender-btn {
+  width: 60px;
+  height: 36px;
+  border: 1px solid var(--color-border);
+  background-color: white;
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.passenger-form__gender-btn:first-child {
+  border-radius: var(--radius-sm) 0 0 var(--radius-sm);
+}
+
+.passenger-form__gender-btn:last-child {
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.passenger-form__gender-btn--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.passenger-form__checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  margin-top: var(--spacing-md);
+}
+
+.passenger-form__checkbox-label input[type="checkbox"] {
+  accent-color: var(--color-primary);
+  width: 16px;
+  height: 16px;
+}
+
+.passenger-form__close {
+  cursor: pointer;
+  color: var(--color-text-light);
+  font-size: var(--font-size-lg);
+  width: 24px;
+  text-align: center;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.passenger-form__close:hover {
+  color: var(--color-text);
+}
+
+.passenger-form__actions {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--spacing-md);
+  background-color: var(--color-bg);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.passenger-form__actions > .passenger-form__next {
+  cursor: pointer;
+  border: 1px solid black;
+  background: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+.passenger-form__actions--valid {
+  background-color: #B2F6A1;
+}
+
+.passenger-form__actions--error {
+  background-color: #ffb59e;
+}
+
+.passenger-form__success {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: white;
+  font-weight: 600;
+  font-size: var(--font-size-base);
+}

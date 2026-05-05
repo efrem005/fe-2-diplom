@@ -1,0 +1,61 @@
+:root {
+  /* Цвета */
+  --color-primary: #FFB100;
+  --color-primary-hover: #E5A000;
+  --color-primary-active: #CC8E00;
+  --color-dark: #2D2D31;
+  --color-dark-light: #3B3B40;
+  --color-bg: #F5F5F8;
+  --color-bg-white: #FFFFFF;
+  --color-text: #333333;
+  --color-text-secondary: #888888;
+  --color-text-light: #AAAAAA;
+  --color-border: #E0E0E0;
+  --color-border-light: #F0F0F0;
+  --color-success: #4CAF50;
+  --color-error: #F44336;
+  --color-warning: #FF9800;
+  --color-disabled: #CCCCCC;
+  --color-seat-available: #4CAF50;
+  --color-seat-selected: #FFB100;
+  --color-seat-occupied: #CCCCCC;
+
+  /* Размеры */
+  --max-width: 1200px;
+  --header-height: 80px;
+  --steps-height: 56px;
+  --sidebar-width: 240px;
+
+  /* Отступы */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  /* Шрифты */
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 14px;
+  --font-size-base: 15px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 32px;
+  --font-size-3xl: 48px;
+
+  /* Радиусы */
+  --radius-sm: 3px;
+  --radius-md: 5px;
+  --radius-lg: 8px;
+  --radius-full: 50%;
+
+  /* Тени */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+  /* Переходы */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.3s ease;
+}

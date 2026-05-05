@@ -1,0 +1,124 @@
+.subscription__title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: white;
+  margin-bottom: var(--spacing-xs);
+}
+
+.subscription__text {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: var(--spacing-md);
+}
+
+.subscription__form {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.subscription__input {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  background-color: white;
+}
+
+.subscription__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.subscription__button {
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  color: white;
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.subscription__button:hover:not(:disabled) {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: white;
+}
+
+.subscription__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.subscription__message {
+  margin-top: var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.subscription__message--success {
+  color: var(--color-success);
+}
+
+.subscription__message--error {
+  color: var(--color-error);
+}
+
+.subscription__modal {
+  text-align: center;
+  padding: var(--spacing-lg);
+}
+
+.subscription__modal-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--spacing-md);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.subscription__modal-icon--success {
+  background-color: var(--color-success);
+  color: white;
+}
+
+.subscription__modal-icon--error {
+  background-color: var(--color-error);
+  color: white;
+}
+
+.subscription__modal-title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.subscription__modal-text {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-lg);
+}
+
+.subscription__modal-button {
+  padding: var(--spacing-sm) var(--spacing-xl);
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.subscription__modal-button:hover {
+  background-color: var(--color-primary-hover);
+}

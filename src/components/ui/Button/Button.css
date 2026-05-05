@@ -1,0 +1,89 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.button:active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+.button--disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Варианты */
+.button--primary {
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+}
+
+.button--primary:hover:not(:disabled) {
+  background-color: var(--color-primary-hover);
+}
+
+.button--secondary {
+  background-color: var(--color-dark);
+  color: white;
+}
+
+.button--secondary:hover:not(:disabled) {
+  background-color: var(--color-dark-light);
+}
+
+.button--outline {
+  background-color: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+.button--outline:hover:not(:disabled) {
+  background-color: var(--color-bg);
+}
+
+.button--ghost {
+  background-color: transparent;
+  color: var(--color-text-secondary);
+}
+
+.button--ghost:hover:not(:disabled) {
+  color: var(--color-primary);
+}
+
+/* Размеры */
+.button--sm {
+  padding: 6px 12px;
+  font-size: var(--font-size-sm);
+}
+
+.button--md {
+  padding: 8px 20px;
+  font-size: var(--font-size-base);
+}
+
+.button--lg {
+  padding: 12px 32px;
+  font-size: var(--font-size-lg);
+}
+
+/* Лоадер */
+.button__loader {
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

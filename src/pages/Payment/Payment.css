@@ -1,0 +1,246 @@
+.payment {
+  min-height: 60vh;
+}
+
+.payment__layout {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.payment__sidebar {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.payment__sidebar-title {
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__trip-summary {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-md);
+}
+
+.payment__trip-section {
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__trip-label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-dark);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-xs);
+}
+
+.payment__trip-arrow {
+  color: var(--color-primary);
+}
+
+.payment__trip-info {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.payment__trip-times {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+}
+
+.payment__passengers-summary {
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border-light);
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__passengers-label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-dark);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-xs);
+}
+
+.payment__passenger-row {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.payment__passenger-seats {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+}
+
+.payment__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-border-light);
+  font-size: var(--font-size-base);
+  font-weight: 700;
+}
+
+.payment__total-price {
+  font-size: var(--font-size-lg);
+  color: var(--color-primary);
+}
+
+/* Контент */
+.payment__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.payment__section-title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__method-cards {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.payment__method-card {
+  padding: var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: white;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.payment__method-card:hover {
+  border-color: var(--color-primary);
+}
+
+.payment__method-card--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+/* Форма карты */
+.payment__card-form {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__field {
+  margin-bottom: var(--spacing-md);
+}
+
+.payment__field-row {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.payment__field-row .payment__field {
+  flex: 1;
+}
+
+.payment__label {
+  display: block;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.payment__input {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-base);
+  transition: border-color var(--transition-fast);
+}
+
+.payment__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.payment__input--error {
+  border-color: #F44336;
+}
+
+.payment__error {
+  display: block;
+  font-size: 11px;
+  color: #F44336;
+  margin-top: 2px;
+}
+
+.payment__error {
+  padding: var(--spacing-md);
+  background-color: #FFEBEE;
+  border: 1px solid #FFCDD2;
+  border-radius: var(--radius-sm);
+  color: #D32F2F;
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Кнопки */
+.payment__actions {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.payment__submit {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.payment__submit:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.payment__submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.payment__back {
+  padding: var(--spacing-md) var(--spacing-lg);
+  background-color: white;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.payment__back:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}

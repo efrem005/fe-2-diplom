@@ -1,0 +1,187 @@
+.route-card {
+  display: grid;
+  grid-template-columns: 140px 1fr auto;
+  background-color: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  border: 1px solid var(--color-border);
+  min-height: 140px;
+  margin-bottom: var(--spacing-md);
+}
+
+/* ===== Левая панель (серая) ===== */
+.route-card__info {
+  background-color: #E8E6EE;
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-right: 1px solid var(--color-border-light);
+}
+
+.route-card__train-icon {
+  width: 56px;
+  height: 56px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 6px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.route-card__train-icon img {
+  width: 32px;
+  height: 32px;
+}
+
+.route-card__train-number {
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  color: var(--color-dark);
+  margin-bottom: 4px;
+}
+
+.route-card__train-route {
+  font-size: 11px;
+  color: var(--color-text-secondary);
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* ===== Расписание ===== */
+.route-card__time-containe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.route-card__schedule {
+  display: flex;
+  align-items: center;
+  padding: var(--spacing-md) var(--spacing-lg);
+  gap: var(--spacing-md);
+}
+
+.route-card__time-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 100px;
+}
+
+.route-card__time {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-dark);
+  line-height: 1.2;
+}
+
+.route-card__city {
+  font-size: 12px;
+  color: var(--color-text);
+  line-height: 1.2;
+}
+
+.route-card__station {
+  font-size: 11px;
+  color: var(--color-text-light);
+  line-height: 1.2;
+}
+
+.route-card__arrow-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 50px;
+}
+
+.route-card__duration {
+  font-size: 11px;
+  color: var(--color-text-light);
+}
+
+.route-card__arrow {
+  font-size: 20px;
+  color: var(--color-primary);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ===== Классы и цены ===== */
+.route-card__classes {
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-md);
+  gap: 4px;
+  min-width: 180px;
+  border-left: 1px solid var(--color-border-light);
+}
+
+.route-card__class-row {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.route-card__class-name {
+  flex: 1;
+  color: var(--color-text);
+}
+
+.route-card__class-count {
+  color: var(--color-primary);
+  font-weight: 600;
+  min-width: 20px;
+  text-align: right;
+}
+
+.route-card__class-price {
+  font-weight: 700;
+  color: var(--color-dark);
+  white-space: nowrap;
+}
+
+.route-card__features {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border-light);
+}
+
+.route-card__feature {
+  width: 15px;
+  opacity: 0.35;
+}
+
+.route-card__button {
+  margin-top: 8px;
+  padding: 8px 16px;
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.15s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.route-card__button:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.route-card__button:active {
+  background-color: var(--color-primary-active);
+}

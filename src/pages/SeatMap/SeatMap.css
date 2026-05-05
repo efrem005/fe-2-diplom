@@ -1,0 +1,587 @@
+/* Общие стили */
+.seat-map__layout {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  background-color: var(--color-bg);
+  min-height: 60vh;
+}
+
+.seat-map__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.seat-map__title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* Детали маршрута */
+.seat-map__route-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: white;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--spacing-md);
+}
+
+/* Переопределение для новой структуры train-summary */
+.seat-map__route-info.train-summary {
+  display: flex;
+  flex-wrap: nowrap;
+  padding: 0;
+  background-color: #f9f9f9;
+  border: none;
+  gap: 0;
+  margin: 0;
+}
+
+.seat-map__back-btn {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: white;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.seat-map__back-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.seat-map__route-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.seat-map__route-train {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.seat-map__route-path {
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+}
+
+.seat-map__route-time {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+}
+
+/* Типы вагонов */
+.seat-map__coach-types {
+  display: flex;
+  gap: var(--spacing-md);
+  margin: var(--spacing-md);
+}
+
+.seat-map__coach-type-btn {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: white;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.seat-map__coach-type-btn:hover { border-color: var(--color-primary); }
+
+.seat-map__coach-type-btn--active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-dark);
+  font-weight: 700;
+}
+
+/* Табы вагонов */
+.seat-map__coach-tabs {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm) 10px;
+  border-top: 1px solid var(--color-border-light);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.seat-map__coach-tabs-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-right: var(--spacing-sm);
+}
+
+.seat-map__coach-tab {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: none;
+  background: none;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-light);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.seat-map__coach-tab:hover { color: var(--color-text); }
+
+.seat-map__coach-tab--active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Карточка вагона */
+.seat-map__wagon {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.seat-map__wagon-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border-light);
+}
+
+.seat-map__wagon-number {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.seat-map__wagon-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+}
+
+.seat-map__wagon-value {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-dark);
+}
+
+.seat-map__wagon-info-block {
+  display: flex;
+  gap: var(--spacing-lg);
+}
+
+.seat-map__wagon-info-block > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.seat-map__wagon-info-label {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+}
+
+.seat-map__wagon-info-value {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--color-dark);
+}
+
+.seat-map__wagon-services {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.seat-map__wagon-service-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--color-text);
+  border-radius: var(--radius-md);
+  background-color: white;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  padding: 4px;
+}
+
+.seat-map__wagon-service-btn:hover {
+  background-color: var(--color-primary);
+}
+
+.seat-map__wagon-service-btn--active {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary);
+}
+
+.seat-map__wagon-service-btn img,
+.seat-map__wagon-service-included img {
+  width: 80%;
+  height: 80%;
+  object-fit: contain;
+}
+
+.seat-map__wagon-service-included {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary);
+  padding: 4px;
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Тело вагона */
+.seat-map__wagon-body {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: var(--spacing-lg);
+}
+
+.seat-map__wagon-header,
+.seat-map__wagon-footer {
+  flex-shrink: 0;
+  height: 120px;
+  display: flex;
+  align-items: center;
+}
+
+.seat-map__wagon-header img,
+.seat-map__wagon-footer img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  opacity: 0.5;
+}
+
+.seat-map__wagon-seats {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Таблица мест */
+.seat-map__wagon-table {
+  border-collapse: separate;
+  padding: 0 4px;
+  border-top: 3px solid #ccc;
+  border-bottom: 3px solid #ccc;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.seat-map__wagon-table tr {
+  display: flex;
+  justify-content: center;
+  height: 28px;
+}
+
+.seat-map__wagon-table td {
+  padding: 0;
+  text-align: center;
+}
+
+/* Места - общие стили */
+.seat-map__seat {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  border: 1px solid #D0D0D0;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.1s ease;
+  background-color: #E8E8E8;
+  color: #666;
+}
+
+.seat-map__seat:hover {
+  background-color: #FFB100 !important;
+  border-color: #FFB100 !important;
+  color: var(--color-dark) !important;
+}
+
+.seat-map__seat.seat--selected {
+  background-color: #FFB100 !important;
+  border-color: #E5A000 !important;
+  color: var(--color-dark) !important;
+  font-weight: 700 !important;
+}
+
+.seat-map__seat.seat--occupied {
+  background-color: #D0D0D0 !important;
+  border-color: #C0C0C0 !important;
+  color: #999 !important;
+  cursor: not-allowed;
+}
+
+/* Ряд боковых мест */
+.seat-map__wagon-row--side {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 2px solid var(--color-border);
+}
+
+/* Легенда */
+.seat-map__legend--footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 15px;
+}
+
+.seat-map__legend {
+  display: flex;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-md);
+  border-top: 1px solid var(--color-border-light);
+}
+
+.seat-map__legend-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.seat-map__legend-item::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+}
+
+.seat-map__legend-item--free::before { background-color: #E8E8E8; }
+.seat-map__legend-item--selected::before { background-color: #FFB100; border-color: #E5A000; }
+.seat-map__legend-item--occupied::before { background-color: #D0D0D0; border-color: #C0C0C0; }
+
+/* Футер */
+.seat-map__footer {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: var(--spacing-md) 0;
+}
+
+.seat-map__total {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.seat-map__next {
+  padding: var(--spacing-md) var(--spacing-xl);
+  background-color: var(--color-primary);
+  color: var(--color-dark);
+  font-weight: 700;
+  font-size: var(--font-size-base);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.seat-map__next:hover { background-color: var(--color-primary-hover); }
+
+.seat-map__loading,
+.seat-map__error {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--color-text-secondary);
+}
+
+.seat-map__error { color: var(--color-error); }
+
+/* Два направления (туда и обратно) */
+.seat-map__direction {
+  background-color: white;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--spacing-lg);
+  border-radius: var(--radius-sm);
+}
+
+.seat-map__direction-title {
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  color: var(--color-dark);
+  padding: var(--spacing-md);
+  background-color: var(--color-bg);
+  border-bottom: 1px solid var(--color-border-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.seat-map__header {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 10px 15px;
+}
+
+.seat-map__header > img {
+  width: 40px;
+  height: 32px;
+  margin-right: 10px;
+}
+
+.seat-map__direction--return > .seat-map__header {
+  justify-content: flex-end;
+}
+
+/* train-summary - новая структура блока маршрута */
+.train-summary {
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.col {
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.col:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 20%;
+  height: 60%;
+  width: 1px;
+  background-color: #e0e0e0;
+}
+
+.col-info {
+  flex: 0 0 200px;
+  justify-content: space-between;
+}
+
+.train-icon-circle {
+  width: 60px;
+  height: 60px;
+  margin-right: 12px;
+  flex-shrink: 0;
+  padding: 10px;
+  border: 2px solid white;
+  border-radius: 50%;
+}
+
+.text-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.train-number {
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.route-path {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.4;
+}
+
+.col-departure {
+  flex: 1;
+  text-align: center;
+}
+
+.time {
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+}
+
+.city {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-top: 4px;
+}
+
+.station {
+  font-size: 14px;
+  color: #999;
+  margin-top: 2px;
+}
+
+.col-arrival {
+  flex: 1;
+  text-align: center;
+}
+
+.arrow-icon {
+  width: 20px;
+  height: 10px;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.arrival-text-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.col-duration {
+  flex: 0 0 auto;
+  background-color: #f5f5f5;
+}
+
+.clock-icon-wrapper {
+  display: flex;
+  align-items: center;
+  margin-right: 12px;
+}
+
+.clock-svg {
+  width: 28px;
+  height: 28px;
+}
+
+.duration-text {
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  line-height: 1.2;
+}

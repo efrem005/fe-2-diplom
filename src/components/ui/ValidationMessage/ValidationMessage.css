@@ -1,0 +1,18 @@
+.validation-message {
+  display: block;
+  font-size: 11px;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+.validation-message--error {
+  color: #F44336;
+}
+
+.validation-message--warning {
+  color: #FF9800;
+}
+
+.validation-message--success {
+  color: #4CAF50;
+}

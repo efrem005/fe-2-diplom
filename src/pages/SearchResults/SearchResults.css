@@ -1,0 +1,117 @@
+.search-results__layout {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  background-color: var(--color-bg);
+  min-height: 60vh;
+}
+
+.search-results__sidebar {
+  width: 240px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.search-results__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.search-results__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-md);
+}
+
+.search-results__count {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.search-results__controls {
+  display: flex;
+  gap: var(--spacing-lg);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  align-items: center;
+}
+
+.search-results__sort {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.search-results__sort-label {
+  color: var(--color-text-secondary);
+  margin-right: var(--spacing-xs);
+}
+
+.search-results__sort-select {
+  border: none;
+  background-color: inherit;
+  background-image: none;
+  font-size: var(--font-size-sm);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+  min-width: 140px;
+  appearance: none;
+}
+
+.search-results__sort-select:hover {
+  border-color: var(--color-primary);
+}
+
+.search-results__sort-select:focus {
+  outline: none;
+}
+
+.search-results__per-page {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.search-results__per-page-label {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.search-results__per-page-buttons {
+  display: flex;
+  gap: 2px;
+}
+
+.search-results__per-page-btn {
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.search-results__per-page-btn:hover {
+  color: var(--color-text);
+}
+
+.search-results__per-page-btn--active {
+  color: var(--color-dark);
+  font-weight: 600;
+}
+
+.search-results__loading,
+.search-results__error {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+.search-results__error {
+  color: var(--color-error);
+}

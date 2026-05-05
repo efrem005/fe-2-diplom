@@ -1,0 +1,179 @@
+.home__hero {
+  position: relative;
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #8B6914 0%, #D4A017 50%, #C4880D 100%);
+  overflow: hidden;
+}
+
+.home__hero-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url("/fe-2-diplom/img/header-base-image.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.home__hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-width);
+  width: 100%;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-xl);
+}
+
+.home__hero-title {
+  color: white;
+  font-size: var(--font-size-2xl);
+  font-weight: 300;
+  line-height: 1.2;
+  max-width: 300px;
+}
+
+.home__hero-title strong {
+  font-weight: 700;
+}
+
+.home__container {
+  position: relative;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: var(--spacing-xl) var(--spacing-lg);
+}
+
+.home__section-title {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-lg);
+}
+
+.home__section-title--light {
+  color: white;
+}
+
+/* О нас */
+.home__about {
+  background-color: white;
+}
+
+.home__about-content {
+  border-left: 4px solid var(--color-primary);
+  padding-left: var(--spacing-md);
+}
+
+.home__about-text {
+  color: var(--color-text);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-sm);
+}
+
+.home__about-text--accent {
+  font-weight: 500;
+}
+
+.home__about-text--bold {
+  font-weight: 700;
+}
+
+/* Как это работает */
+.home__how {
+  position: relative;
+  background-color: var(--color-primary);
+}
+
+.home__how-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.home__how-more {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border: 1px solid white;
+  border-radius: var(--radius-sm);
+  color: white;
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  background: transparent;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.home__how-more:hover {
+  background-color: white;
+  color: var(--color-dark);
+}
+
+.home__how-items {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-2xl);
+}
+
+.home__how-item {
+  text-align: center;
+}
+
+.home__how-icon {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  background-color: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin: 0 auto var(--spacing-md);
+}
+
+.home__how-label {
+  color: white;
+  font-size: var(--font-size-md);
+  line-height: 1.4;
+}
+
+/* Отзывы */
+.home__reviews {
+  background-color: white;
+}
+
+.home__reviews-list {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.home__review {
+  display: flex;
+  gap: var(--spacing-md);
+  flex: 1;
+}
+
+.home__review-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-border);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.home__review-author {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  margin-bottom: var(--spacing-xs);
+}
+
+.home__review-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  font-style: italic;
+}
